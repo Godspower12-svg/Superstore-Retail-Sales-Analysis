@@ -2,7 +2,7 @@
 
 Completed for my internship at **DATHEON**, I built this interactive dashboard to analyze **9,994 retail orders** across four years, covering **$2,297,200.86 in total sales** and **$286,397.02 in profit** (**12.03% profit margin**). My goal was to look beyond top-line revenue and uncover how customer segments buy, when demand peaks, which product categories actually drive profit, and how heavy discounting affects the bottom line.
 
----
+![Superstore Retail Sales Dashboard](SalesDashboard.png)
 
 ## Dashboard Overview
 * **Total Sales:** $2,297,200.86
